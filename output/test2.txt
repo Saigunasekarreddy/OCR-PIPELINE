@@ -1,0 +1,56 @@
+---- RAW OCR OUTPUT ----
+Best Amine Names
+* Naruto Uzumaki       * Vash the Stampede
+* Goku               ¢ Alucard
+° Luffy             * Homura Akemi
+¢ Ichigo Kurosaki      ¢ Erza Scarlet
+¢ Light Yagami        e Ryuko Matoi
+¢ Edward Elric          ¢ Madoka Kaname
+¢ Lelouch Lamperouge » Spike Spiegel
+¢ Mikasa Ackerman    * Rintarou Okabe
+« Eren Yeager          * Tomoya Okazaki
+° Saitama             ¢ Sakura Kinomoto
+¢ Kenshin Himura     * Holo
+« Natsu Dragneel      e C.C.
+
+«Rem              e Rikka Takanashi
+
+* Zero Two            ¢ Hachiman Hikigaya
+
+© Kirito                * Toru Oikawa
+
+« Asuna              * Shizuo Heiwajima
+
+* Gon Freecss         * Celty Sturluson
+
+* Killua Zoldyck       « Kyouko Sakura
+
+¢ Yusuke Urameshi     * Simon
+
+¢ Inuyasha          ¢ Kamina
+INFOSTALLS.COM
+
+
+---- POST-PROCESSED OUTPUT ----
+Best A mine Names
+* Naruto Uzumaki * Vash the Stampede
+* Goku ¢ Alucard
+° Luffy * Homura Akemi
+¢ Ichigo Kurosaki ¢ Erza Scarlet
+¢ Light Yagami e Ryuko Matoi
+¢ Edward Elric ¢ Madoka Kaname
+¢ Lelouch Lamperouge » Spike Spiegel
+¢ Mikasa Ackerman * Rintarou Okabe
+« Eren Yeager * Tomoya Okazaki
+° Saitama ¢ Sakura Kinomoto
+¢ Kenshin Himura * Holo
+« Natsu Dragneel eC. C.
+« Rem e Rikka Takanashi
+* Zero Two ¢ Hachiman Hikigaya
+© Kirito * Toru Oikawa
+« Asuna * Shizuo Heiwajima
+* Gon Freecss * Celty Sturluson
+* Killua Zoldyck « Kyouko Sakura
+¢ Yusuke Urameshi * Simon
+¢ Inuyasha ¢ Kamina
+INFOSTALLS. COM

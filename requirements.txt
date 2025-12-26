@@ -1,0 +1,4 @@
+opencv-python
+pytesseract
+spacy
+numpy

@@ -1,0 +1,17 @@
+---- RAW OCR OUTPUT ----
+OPTICAL CHARACTER RECOGNITION TEST
+This isa sample document image,
+
+Itis used to test OCR pipelines.
+
+Invoice No: 12345
+
+Total Amount Rs 5,400
+
+
+---- POST-PROCESSED OUTPUT ----
+OPTICAL CHARACTER RECOGNITION TEST
+This isa sample document image,
+It is used to test OCR pipelines.
+Invoice No: 12345
+Total Amount Rs 5, 400

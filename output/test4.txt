@@ -1,0 +1,27 @@
+---- RAW OCR OUTPUT ----
+HTML Text Formatting and Formatting Elements
+
+<strong> - Important text                 a  an
+g         P                   <smalk = sHfGilsk text
+
+:                     AAW ©
+<b> - Bold text    <u> - unaetind 2
+<i> - Italic text    Ks Qs   <mark> - Marked text
+<del> - Relate Be   <ins> - Inserted text
+ran S) \i              <em> - Emphasized text
+<sub> - Subscript text
+
+<sup> - Superscript text
+
+
+---- POST-PROCESSED OUTPUT ----
+HTML Text Formatting and Formatting Elements
+<strong> - Important text a an
+g P <smalk = sHfGilsk text
+: AAW ©
+<b> - Bold text <u> - unaetind 2
+<i> - Italic text Ks Qs <mark> - Marked text
+<del> - Relate Be <ins> - Inserted text
+ran S) \ i <em> - Emphasized text
+<sub> - Subscript text
+<sup> - Superscript text

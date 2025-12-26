@@ -1,0 +1,18 @@
+---- RAW OCR OUTPUT ----
+Name: Sakuta AZUSagawa
+Species: Human
+Birthday: April 10
+Gender: Male
+Educated at: Minegahara High School
+Abilities: Student
+Role: Main Protagonist
+
+
+---- POST-PROCESSED OUTPUT ----
+Name: Sakuta AZUSagawa
+Species: Human
+Birthday: April 10
+Gender: Male
+Educated at: Minegahara High School
+Abilities: Student
+Role: Main Protagonist
